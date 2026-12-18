@@ -1,0 +1,323 @@
+{
+  "slug": "population",
+  "dataset_id": 1,
+  "charts": [
+    {
+      "id": 1,
+      "title": "Population in selected year, million people",
+      "params": {
+        "datasource": "1__table",
+        "time_range": "No filter",
+        "adhoc_filters": [],
+        "row_limit": 1000,
+        "show_legend": true,
+        "viz_type": "big_number_total",
+        "metric": "population_millions",
+        "y_axis_format": ",.2f",
+        "subheader": "",
+        "header_font_size": 0.6
+      }
+    },
+    {
+      "id": 2,
+      "title": "Population by region, 1960–2024 · million people",
+      "params": {
+        "datasource": "1__table",
+        "time_range": "No filter",
+        "adhoc_filters": [],
+        "row_limit": 1000,
+        "show_legend": true,
+        "viz_type": "echarts_timeseries_line",
+        "metrics": [
+          "population_millions"
+        ],
+        "x_axis": "year",
+        "groupby": [
+          "region_code"
+        ],
+        "x_axis_sort_asc": true,
+        "x_axis_sort": "year",
+        "x_axis_title": "Year",
+        "y_axis_title": "Million people",
+        "y_axis_format": ",.0f",
+        "legendType": "scroll",
+        "legendOrientation": "top",
+        "rich_tooltip": true,
+        "connect_nulls": false,
+        "truncateXAxis": true
+      }
+    },
+    {
+      "id": 3,
+      "title": "Regions in selected year · sample totals",
+      "params": {
+        "datasource": "1__table",
+        "time_range": "No filter",
+        "adhoc_filters": [],
+        "row_limit": 1000,
+        "show_legend": true,
+        "viz_type": "table",
+        "query_mode": "aggregate",
+        "groupby": [
+          "region_name"
+        ],
+        "metrics": [
+          "population_millions",
+          "countries",
+          "growth_people",
+          "growth_pct"
+        ],
+        "order_desc": true,
+        "timeseries_limit_metric": "population_millions",
+        "include_search": false,
+        "page_length": 10,
+        "show_cell_bars": false,
+        "column_config": {
+          "population_millions": {
+            "d3NumberFormat": ",.2f"
+          },
+          "countries": {
+            "d3NumberFormat": ",.0f"
+          },
+          "growth_people": {
+            "d3NumberFormat": "+,.0f"
+          },
+          "growth_pct": {
+            "d3NumberFormat": "+,.2f"
+          }
+        }
+      }
+    }
+  ],
+  "position": {
+    "DASHBOARD_VERSION_KEY": "v2",
+    "ROOT_ID": {
+      "id": "ROOT_ID",
+      "type": "ROOT",
+      "children": [
+        "GRID_ID"
+      ]
+    },
+    "GRID_ID": {
+      "id": "GRID_ID",
+      "type": "GRID",
+      "children": [
+        "ROW-1",
+        "ROW-2",
+        "ROW-3"
+      ],
+      "parents": [
+        "ROOT_ID"
+      ]
+    },
+    "HEADER_ID": {
+      "id": "HEADER_ID",
+      "type": "HEADER",
+      "meta": {
+        "text": "Population of 12 selected countries"
+      }
+    },
+    "ROW-1": {
+      "id": "ROW-1",
+      "type": "ROW",
+      "children": [
+        "CHART-1"
+      ],
+      "parents": [
+        "ROOT_ID",
+        "GRID_ID"
+      ],
+      "meta": {
+        "background": "BACKGROUND_TRANSPARENT"
+      }
+    },
+    "CHART-1": {
+      "id": "CHART-1",
+      "type": "CHART",
+      "children": [],
+      "parents": [
+        "ROOT_ID",
+        "GRID_ID",
+        "ROW-1"
+      ],
+      "meta": {
+        "chartId": 1,
+        "sliceName": "Population in selected year, million people",
+        "uuid": "7aaf7ead-abd4-41dc-b177-02be02084d31",
+        "width": 12,
+        "height": 18
+      }
+    },
+    "ROW-2": {
+      "id": "ROW-2",
+      "type": "ROW",
+      "children": [
+        "CHART-2"
+      ],
+      "parents": [
+        "ROOT_ID",
+        "GRID_ID"
+      ],
+      "meta": {
+        "background": "BACKGROUND_TRANSPARENT"
+      }
+    },
+    "CHART-2": {
+      "id": "CHART-2",
+      "type": "CHART",
+      "children": [],
+      "parents": [
+        "ROOT_ID",
+        "GRID_ID",
+        "ROW-2"
+      ],
+      "meta": {
+        "chartId": 2,
+        "sliceName": "Population by region, 1960–2024 · million people",
+        "uuid": "abf579f4-ae0c-4b7e-a70f-702b7fc7161d",
+        "width": 12,
+        "height": 42
+      }
+    },
+    "ROW-3": {
+      "id": "ROW-3",
+      "type": "ROW",
+      "children": [
+        "CHART-3"
+      ],
+      "parents": [
+        "ROOT_ID",
+        "GRID_ID"
+      ],
+      "meta": {
+        "background": "BACKGROUND_TRANSPARENT"
+      }
+    },
+    "CHART-3": {
+      "id": "CHART-3",
+      "type": "CHART",
+      "children": [],
+      "parents": [
+        "ROOT_ID",
+        "GRID_ID",
+        "ROW-3"
+      ],
+      "meta": {
+        "chartId": 3,
+        "sliceName": "Regions in selected year · sample totals",
+        "uuid": "13a3a771-2928-42b8-9f32-422c9480fa8c",
+        "width": 12,
+        "height": 48
+      }
+    }
+  },
+  "native_filters": [
+    {
+      "id": "NATIVE_FILTER-region",
+      "name": "Region (selected countries)",
+      "filterType": "filter_select",
+      "targets": [
+        {
+          "datasetId": 1,
+          "column": {
+            "name": "region_code"
+          }
+        }
+      ],
+      "scope": {
+        "rootPath": [
+          "ROOT_ID"
+        ],
+        "excluded": []
+      },
+      "cascadeParentIds": [],
+      "controlValues": {
+        "multiSelect": true,
+        "enableEmptyFilter": false,
+        "defaultToFirstItem": false,
+        "searchAllOptions": false
+      },
+      "defaultDataMask": {
+        "extraFormData": {},
+        "filterState": {},
+        "ownState": {}
+      },
+      "type": "NATIVE_FILTER"
+    },
+    {
+      "id": "NATIVE_FILTER-year",
+      "name": "Year (KPI and table)",
+      "filterType": "filter_select",
+      "targets": [
+        {
+          "datasetId": 1,
+          "column": {
+            "name": "year"
+          }
+        }
+      ],
+      "scope": {
+        "rootPath": [
+          "ROOT_ID"
+        ],
+        "excluded": [
+          2
+        ]
+      },
+      "cascadeParentIds": [],
+      "controlValues": {
+        "multiSelect": false,
+        "enableEmptyFilter": false,
+        "defaultToFirstItem": false,
+        "searchAllOptions": false
+      },
+      "defaultDataMask": {
+        "extraFormData": {
+          "filters": [
+            {
+              "col": "year",
+              "op": "IN",
+              "val": [
+                2023
+              ]
+            }
+          ]
+        },
+        "filterState": {
+          "value": [
+            2023
+          ],
+          "label": "2023"
+        },
+        "ownState": {}
+      },
+      "type": "NATIVE_FILTER"
+    }
+  ],
+  "metrics": [
+    [
+      "population_millions",
+      "Population, million people",
+      "SUM(population_total) / 1000000.0",
+      ",.2f"
+    ],
+    [
+      "countries",
+      "Countries",
+      "SUM(country_count)",
+      ",.0f"
+    ],
+    [
+      "growth_people",
+      "Annual change, people",
+      "SUM(growth_people)",
+      "+,.0f"
+    ],
+    [
+      "growth_pct",
+      "Annual change, %",
+      "CASE WHEN COUNT(previous_year_population) = COUNT(*) THEN 100.0 * SUM(growth_people) / NULLIF(SUM(previous_year_population), 0) END",
+      "+,.2f"
+    ]
+  ]
+}

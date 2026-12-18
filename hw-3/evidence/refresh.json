@@ -1,0 +1,503 @@
+{
+  "initial": {
+    "mode": "full",
+    "affected_group_count": 454,
+    "affected_groups": null,
+    "state": {
+      "source_rows": 779,
+      "mart_rows": 454,
+      "sha256": "ccae2e8dea83cc0bc0c5c05191646952946602cda3abf380a8607bfc600384ea"
+    },
+    "checks": [
+      {
+        "check_name": "key_and_required_fields",
+        "failures": 0
+      },
+      {
+        "check_name": "metrics_against_details",
+        "failures": 0
+      }
+    ]
+  },
+  "initial_replay": {
+    "mode": "incremental",
+    "affected_group_count": 0,
+    "affected_groups": [],
+    "state": {
+      "source_rows": 779,
+      "mart_rows": 454,
+      "sha256": "ccae2e8dea83cc0bc0c5c05191646952946602cda3abf380a8607bfc600384ea"
+    },
+    "checks": [
+      {
+        "check_name": "key_and_required_fields",
+        "failures": 0
+      },
+      {
+        "check_name": "metrics_against_details",
+        "failures": 0
+      }
+    ]
+  },
+  "changed": {
+    "mode": "incremental",
+    "affected_group_count": 4,
+    "affected_groups": [
+      {
+        "region_code": "ECS",
+        "year": 2022
+      },
+      {
+        "region_code": "ECS",
+        "year": 2023
+      },
+      {
+        "region_code": "LCN",
+        "year": 2023
+      },
+      {
+        "region_code": "LCN",
+        "year": 2024
+      }
+    ],
+    "state": {
+      "source_rows": 779,
+      "mart_rows": 454,
+      "sha256": "066bdeae14d25707ca079897ec2838db9b1011cdf6909f799b9866a5a5e64a2f"
+    },
+    "checks": [
+      {
+        "check_name": "key_and_required_fields",
+        "failures": 0
+      },
+      {
+        "check_name": "metrics_against_details",
+        "failures": 0
+      }
+    ]
+  },
+  "change_replay": {
+    "mode": "incremental",
+    "affected_group_count": 0,
+    "affected_groups": [],
+    "state": {
+      "source_rows": 779,
+      "mart_rows": 454,
+      "sha256": "066bdeae14d25707ca079897ec2838db9b1011cdf6909f799b9866a5a5e64a2f"
+    },
+    "checks": [
+      {
+        "check_name": "key_and_required_fields",
+        "failures": 0
+      },
+      {
+        "check_name": "metrics_against_details",
+        "failures": 0
+      }
+    ]
+  },
+  "recent_before": [
+    {
+      "region_code": "EAS",
+      "year": 2022,
+      "region_name": "East Asia & Pacific",
+      "population_total": 1563318710,
+      "country_count": 3,
+      "previous_year_population": 1563727005,
+      "growth_people": -408295,
+      "growth_pct": "-0.026110"
+    },
+    {
+      "region_code": "EAS",
+      "year": 2023,
+      "region_name": "East Asia & Pacific",
+      "population_total": 1561886572,
+      "country_count": 3,
+      "previous_year_population": 1563318710,
+      "growth_people": -1432138,
+      "growth_pct": "-0.091609"
+    },
+    {
+      "region_code": "EAS",
+      "year": 2024,
+      "region_name": "East Asia & Pacific",
+      "population_total": 1560144657,
+      "country_count": 3,
+      "previous_year_population": 1561886572,
+      "growth_people": -1741915,
+      "growth_pct": "-0.111526"
+    },
+    {
+      "region_code": "ECS",
+      "year": 2022,
+      "region_name": "Europe & Central Asia",
+      "population_total": 363235203,
+      "country_count": 4,
+      "previous_year_population": 362763651,
+      "growth_people": 471552,
+      "growth_pct": "0.129989"
+    },
+    {
+      "region_code": "ECS",
+      "year": 2023,
+      "region_name": "Europe & Central Asia",
+      "population_total": 364011689,
+      "country_count": 4,
+      "previous_year_population": 363235203,
+      "growth_people": 776486,
+      "growth_pct": "0.213769"
+    },
+    {
+      "region_code": "ECS",
+      "year": 2024,
+      "region_name": "Europe & Central Asia",
+      "population_total": 365018894,
+      "country_count": 4,
+      "previous_year_population": 364011689,
+      "growth_people": 1007205,
+      "growth_pct": "0.276696"
+    },
+    {
+      "region_code": "LCN",
+      "year": 2022,
+      "region_name": "Latin America & Caribbean ",
+      "population_total": 210306415,
+      "country_count": 1,
+      "previous_year_population": 209550294,
+      "growth_people": 756121,
+      "growth_pct": "0.360830"
+    },
+    {
+      "region_code": "LCN",
+      "year": 2023,
+      "region_name": "Latin America & Caribbean ",
+      "population_total": 211140729,
+      "country_count": 1,
+      "previous_year_population": 210306415,
+      "growth_people": 834314,
+      "growth_pct": "0.396714"
+    },
+    {
+      "region_code": "MEA",
+      "year": 2022,
+      "region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+      "population_total": 112618250,
+      "country_count": 1,
+      "previous_year_population": 110957008,
+      "growth_people": 1661242,
+      "growth_pct": "1.497194"
+    },
+    {
+      "region_code": "MEA",
+      "year": 2023,
+      "region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+      "population_total": 114535772,
+      "country_count": 1,
+      "previous_year_population": 112618250,
+      "growth_people": 1917522,
+      "growth_pct": "1.702674"
+    },
+    {
+      "region_code": "MEA",
+      "year": 2024,
+      "region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+      "population_total": 116538258,
+      "country_count": 1,
+      "previous_year_population": 114535772,
+      "growth_people": 2002486,
+      "growth_pct": "1.748350"
+    },
+    {
+      "region_code": "NAC",
+      "year": 2022,
+      "region_name": "North America",
+      "population_total": 333996304,
+      "country_count": 1,
+      "previous_year_population": 332100166,
+      "growth_people": 1896138,
+      "growth_pct": "0.570954"
+    },
+    {
+      "region_code": "NAC",
+      "year": 2023,
+      "region_name": "North America",
+      "population_total": 336755052,
+      "country_count": 1,
+      "previous_year_population": 333996304,
+      "growth_people": 2758748,
+      "growth_pct": "0.825982"
+    },
+    {
+      "region_code": "NAC",
+      "year": 2024,
+      "region_name": "North America",
+      "population_total": 340003797,
+      "country_count": 1,
+      "previous_year_population": 336755052,
+      "growth_people": 3248745,
+      "growth_pct": "0.964720"
+    },
+    {
+      "region_code": "SAS",
+      "year": 2022,
+      "region_name": "South Asia",
+      "population_total": 1425423212,
+      "country_count": 1,
+      "previous_year_population": 1414203896,
+      "growth_people": 11219316,
+      "growth_pct": "0.793331"
+    },
+    {
+      "region_code": "SAS",
+      "year": 2023,
+      "region_name": "South Asia",
+      "population_total": 1438069596,
+      "country_count": 1,
+      "previous_year_population": 1425423212,
+      "growth_people": 12646384,
+      "growth_pct": "0.887202"
+    },
+    {
+      "region_code": "SAS",
+      "year": 2024,
+      "region_name": "South Asia",
+      "population_total": 1450935791,
+      "country_count": 1,
+      "previous_year_population": 1438069596,
+      "growth_people": 12866195,
+      "growth_pct": "0.894685"
+    },
+    {
+      "region_code": "SSF",
+      "year": 2022,
+      "region_name": "Sub-Saharan Africa ",
+      "population_total": 62378410,
+      "country_count": 1,
+      "previous_year_population": 61502603,
+      "growth_people": 875807,
+      "growth_pct": "1.424016"
+    },
+    {
+      "region_code": "SSF",
+      "year": 2023,
+      "region_name": "Sub-Saharan Africa ",
+      "population_total": 63212384,
+      "country_count": 1,
+      "previous_year_population": 62378410,
+      "growth_people": 833974,
+      "growth_pct": "1.336959"
+    },
+    {
+      "region_code": "SSF",
+      "year": 2024,
+      "region_name": "Sub-Saharan Africa ",
+      "population_total": 64007187,
+      "country_count": 1,
+      "previous_year_population": 63212384,
+      "growth_people": 794803,
+      "growth_pct": "1.257353"
+    }
+  ],
+  "recent_after": [
+    {
+      "region_code": "EAS",
+      "year": 2022,
+      "region_name": "East Asia & Pacific",
+      "population_total": 1563318710,
+      "country_count": 3,
+      "previous_year_population": 1563727005,
+      "growth_people": -408295,
+      "growth_pct": "-0.026110"
+    },
+    {
+      "region_code": "EAS",
+      "year": 2023,
+      "region_name": "East Asia & Pacific",
+      "population_total": 1561886572,
+      "country_count": 3,
+      "previous_year_population": 1563318710,
+      "growth_people": -1432138,
+      "growth_pct": "-0.091609"
+    },
+    {
+      "region_code": "EAS",
+      "year": 2024,
+      "region_name": "East Asia & Pacific",
+      "population_total": 1560144657,
+      "country_count": 3,
+      "previous_year_population": 1561886572,
+      "growth_people": -1741915,
+      "growth_pct": "-0.111526"
+    },
+    {
+      "region_code": "ECS",
+      "year": 2023,
+      "region_name": "Europe & Central Asia",
+      "population_total": 364011689,
+      "country_count": 4,
+      "previous_year_population": null,
+      "growth_people": null,
+      "growth_pct": null
+    },
+    {
+      "region_code": "ECS",
+      "year": 2024,
+      "region_name": "Europe & Central Asia",
+      "population_total": 365018894,
+      "country_count": 4,
+      "previous_year_population": 364011689,
+      "growth_people": 1007205,
+      "growth_pct": "0.276696"
+    },
+    {
+      "region_code": "LCN",
+      "year": 2022,
+      "region_name": "Latin America & Caribbean ",
+      "population_total": 210306415,
+      "country_count": 1,
+      "previous_year_population": 209550294,
+      "growth_people": 756121,
+      "growth_pct": "0.360830"
+    },
+    {
+      "region_code": "LCN",
+      "year": 2023,
+      "region_name": "Latin America & Caribbean ",
+      "population_total": 211141729,
+      "country_count": 1,
+      "previous_year_population": 210306415,
+      "growth_people": 835314,
+      "growth_pct": "0.397189"
+    },
+    {
+      "region_code": "LCN",
+      "year": 2024,
+      "region_name": "Latin America & Caribbean ",
+      "population_total": 211998573,
+      "country_count": 1,
+      "previous_year_population": 211141729,
+      "growth_people": 856844,
+      "growth_pct": "0.405815"
+    },
+    {
+      "region_code": "MEA",
+      "year": 2022,
+      "region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+      "population_total": 112618250,
+      "country_count": 1,
+      "previous_year_population": 110957008,
+      "growth_people": 1661242,
+      "growth_pct": "1.497194"
+    },
+    {
+      "region_code": "MEA",
+      "year": 2023,
+      "region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+      "population_total": 114535772,
+      "country_count": 1,
+      "previous_year_population": 112618250,
+      "growth_people": 1917522,
+      "growth_pct": "1.702674"
+    },
+    {
+      "region_code": "MEA",
+      "year": 2024,
+      "region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+      "population_total": 116538258,
+      "country_count": 1,
+      "previous_year_population": 114535772,
+      "growth_people": 2002486,
+      "growth_pct": "1.748350"
+    },
+    {
+      "region_code": "NAC",
+      "year": 2022,
+      "region_name": "North America",
+      "population_total": 333996304,
+      "country_count": 1,
+      "previous_year_population": 332100166,
+      "growth_people": 1896138,
+      "growth_pct": "0.570954"
+    },
+    {
+      "region_code": "NAC",
+      "year": 2023,
+      "region_name": "North America",
+      "population_total": 336755052,
+      "country_count": 1,
+      "previous_year_population": 333996304,
+      "growth_people": 2758748,
+      "growth_pct": "0.825982"
+    },
+    {
+      "region_code": "NAC",
+      "year": 2024,
+      "region_name": "North America",
+      "population_total": 340003797,
+      "country_count": 1,
+      "previous_year_population": 336755052,
+      "growth_people": 3248745,
+      "growth_pct": "0.964720"
+    },
+    {
+      "region_code": "SAS",
+      "year": 2022,
+      "region_name": "South Asia",
+      "population_total": 1425423212,
+      "country_count": 1,
+      "previous_year_population": 1414203896,
+      "growth_people": 11219316,
+      "growth_pct": "0.793331"
+    },
+    {
+      "region_code": "SAS",
+      "year": 2023,
+      "region_name": "South Asia",
+      "population_total": 1438069596,
+      "country_count": 1,
+      "previous_year_population": 1425423212,
+      "growth_people": 12646384,
+      "growth_pct": "0.887202"
+    },
+    {
+      "region_code": "SAS",
+      "year": 2024,
+      "region_name": "South Asia",
+      "population_total": 1450935791,
+      "country_count": 1,
+      "previous_year_population": 1438069596,
+      "growth_people": 12866195,
+      "growth_pct": "0.894685"
+    },
+    {
+      "region_code": "SSF",
+      "year": 2022,
+      "region_name": "Sub-Saharan Africa ",
+      "population_total": 62378410,
+      "country_count": 1,
+      "previous_year_population": 61502603,
+      "growth_people": 875807,
+      "growth_pct": "1.424016"
+    },
+    {
+      "region_code": "SSF",
+      "year": 2023,
+      "region_name": "Sub-Saharan Africa ",
+      "population_total": 63212384,
+      "country_count": 1,
+      "previous_year_population": 62378410,
+      "growth_people": 833974,
+      "growth_pct": "1.336959"
+    },
+    {
+      "region_code": "SSF",
+      "year": 2024,
+      "region_name": "Sub-Saharan Africa ",
+      "population_total": 64007187,
+      "country_count": 1,
+      "previous_year_population": 63212384,
+      "growth_people": 794803,
+      "growth_pct": "1.257353"
+    }
+  ]
+}

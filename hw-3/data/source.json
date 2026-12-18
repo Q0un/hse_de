@@ -1,0 +1,15 @@
+{
+  "indicator": "SP.POP.TOTL",
+  "source": "World Bank, World Development Indicators; CSV packaged by DataHub",
+  "population_url": "https://raw.githubusercontent.com/datasets/population/557416df2e8ca68924565368a85b3a026783a34a/data/population.csv",
+  "countries_url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+  "saved_on": "2026-12-18",
+  "csv_sha256": "6d7c008acfdb28e920e268b10a15e64839d4308c3e24d767e84635e5a5e895f6",
+  "initial_rows": 779,
+  "countries": 12,
+  "years": [
+    1960,
+    2024
+  ],
+  "note": "BRA/2024 held back for late arrival; +1000 BRA/2023 and RUS/2022 deletion in changes.json are synthetic teaching changes, not World Bank revision history."
+}

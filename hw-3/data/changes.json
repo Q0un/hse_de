@@ -1,0 +1,22 @@
+{
+  "upsert": [
+    {
+      "country_code": "BRA",
+      "year": 2024,
+      "population": 211998573,
+      "indicator": "SP.POP.TOTL"
+    },
+    {
+      "country_code": "BRA",
+      "year": 2023,
+      "population": 211141729,
+      "indicator": "SP.POP.TOTL"
+    }
+  ],
+  "delete": [
+    {
+      "country_code": "RUS",
+      "year": 2022
+    }
+  ]
+}

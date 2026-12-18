@@ -1,0 +1,13 @@
+country_code,country_name,region_code,region_name
+AUS,Australia,EAS,East Asia & Pacific
+BRA,Brazil,LCN,Latin America & Caribbean 
+CHN,China,EAS,East Asia & Pacific
+DEU,Germany,ECS,Europe & Central Asia
+EGY,"Egypt, Arab Rep.",MEA,"Middle East, North Africa, Afghanistan & Pakistan"
+FRA,France,ECS,Europe & Central Asia
+GBR,United Kingdom,ECS,Europe & Central Asia
+IND,India,SAS,South Asia
+JPN,Japan,EAS,East Asia & Pacific
+RUS,Russian Federation,ECS,Europe & Central Asia
+USA,United States,NAC,North America
+ZAF,South Africa,SSF,Sub-Saharan Africa 

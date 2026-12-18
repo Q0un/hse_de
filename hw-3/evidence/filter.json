@@ -1,0 +1,233 @@
+{
+  "method": "Actual dashboard UI: selected EAS and clicked Apply filters; captured chart/data responses.",
+  "year_filter": 2023,
+  "region_filter_scope": "all three cards",
+  "year_filter_scope": "KPI and table; trend retains 1960–2024",
+  "changed_cards": [
+    {
+      "chart_id": 1,
+      "title": "Population in selected year, million people",
+      "changed": true
+    },
+    {
+      "chart_id": 2,
+      "title": "Population by region, 1960–2024 · million people",
+      "changed": true
+    },
+    {
+      "chart_id": 3,
+      "title": "Regions in selected year · sample totals",
+      "changed": true
+    }
+  ],
+  "states": {
+    "all": [
+      {
+        "chart_id": 1,
+        "title": "Population in selected year, million people",
+        "filters": [
+          {
+            "col": "year",
+            "op": "IN",
+            "val": [
+              2023
+            ]
+          }
+        ],
+        "row_count": 1,
+        "columns": [
+          "population_millions"
+        ],
+        "first_row": {
+          "population_millions": 4089.612794
+        },
+        "last_row": {
+          "population_millions": 4089.612794
+        },
+        "data_sha256": "ecdbfa6c2a87758d5e3fb0f951446722b185aff5095d2cd888a34178113244ab",
+        "sql": "SELECT SUM(population_total) / 1000000.0 AS population_millions \nFROM mart.population_by_region \nWHERE year IN (2023) \n LIMIT 1000;\n\n"
+      },
+      {
+        "chart_id": 2,
+        "title": "Population by region, 1960–2024 · million people",
+        "filters": [],
+        "row_count": 65,
+        "columns": [
+          "year",
+          "EAS",
+          "ECS",
+          "LCN",
+          "MEA",
+          "NAC",
+          "SAS",
+          "SSF"
+        ],
+        "first_row": {
+          "year": 1960,
+          "EAS": 770.562477,
+          "ECS": 292.524864,
+          "LCN": 72.388126,
+          "MEA": 26.896479,
+          "NAC": 180.671,
+          "SAS": 435.990338,
+          "SSF": 16.440172
+        },
+        "last_row": {
+          "year": 2024,
+          "EAS": 1560.144657,
+          "ECS": 365.018894,
+          "LCN": 211.998573,
+          "MEA": 116.538258,
+          "NAC": 340.003797,
+          "SAS": 1450.935791,
+          "SSF": 64.007187
+        },
+        "data_sha256": "928c585a61075e39d1dab336aa05c3a53a7fa9ade53dabf08f99f24e2e8e8b5f",
+        "sql": "SELECT year AS year, region_code AS region_code, SUM(population_total) / 1000000.0 AS population_millions \nFROM mart.population_by_region GROUP BY year, region_code ORDER BY population_millions DESC \n LIMIT 1000;\n\n"
+      },
+      {
+        "chart_id": 3,
+        "title": "Regions in selected year · sample totals",
+        "filters": [
+          {
+            "col": "year",
+            "op": "IN",
+            "val": [
+              2023
+            ]
+          }
+        ],
+        "row_count": 7,
+        "columns": [
+          "region_name",
+          "population_millions",
+          "countries",
+          "growth_people",
+          "growth_pct"
+        ],
+        "first_row": {
+          "region_name": "East Asia & Pacific",
+          "population_millions": 1561.886572,
+          "countries": 3,
+          "growth_people": -1432138,
+          "growth_pct": -0.09160883131757568
+        },
+        "last_row": {
+          "region_name": "Sub-Saharan Africa ",
+          "population_millions": 63.212384,
+          "countries": 1,
+          "growth_people": 833974,
+          "growth_pct": 1.3369593742450312
+        },
+        "data_sha256": "3864a006f272a2c1d53822391756d09a19b0686cca9721f339b51dc98f777351",
+        "sql": "SELECT region_name AS region_name, SUM(population_total) / 1000000.0 AS population_millions, SUM(country_count) AS countries, SUM(growth_people) AS growth_people, CASE WHEN COUNT(previous_year_population) = COUNT(*) THEN 100.0 * SUM(growth_people) / NULLIF(SUM(previous_year_population), 0) END AS growth_pct \nFROM mart.population_by_region \nWHERE year IN (2023) GROUP BY region_name ORDER BY population_millions DESC \n LIMIT 1000;\n\n"
+      }
+    ],
+    "EAS": [
+      {
+        "chart_id": 1,
+        "title": "Population in selected year, million people",
+        "filters": [
+          {
+            "col": "region_code",
+            "op": "IN",
+            "val": [
+              "EAS"
+            ]
+          },
+          {
+            "col": "year",
+            "op": "IN",
+            "val": [
+              2023
+            ]
+          }
+        ],
+        "row_count": 1,
+        "columns": [
+          "population_millions"
+        ],
+        "first_row": {
+          "population_millions": 1561.886572
+        },
+        "last_row": {
+          "population_millions": 1561.886572
+        },
+        "data_sha256": "1ea2ad76f9e366f1bcdc6f99f98447900ada438d45e13c50d127b77a98b86ccc",
+        "sql": "SELECT SUM(population_total) / 1000000.0 AS population_millions \nFROM mart.population_by_region \nWHERE region_code IN ('EAS') AND year IN (2023) \n LIMIT 1000;\n\n"
+      },
+      {
+        "chart_id": 3,
+        "title": "Regions in selected year · sample totals",
+        "filters": [
+          {
+            "col": "region_code",
+            "op": "IN",
+            "val": [
+              "EAS"
+            ]
+          },
+          {
+            "col": "year",
+            "op": "IN",
+            "val": [
+              2023
+            ]
+          }
+        ],
+        "row_count": 1,
+        "columns": [
+          "region_name",
+          "population_millions",
+          "countries",
+          "growth_people",
+          "growth_pct"
+        ],
+        "first_row": {
+          "region_name": "East Asia & Pacific",
+          "population_millions": 1561.886572,
+          "countries": 3,
+          "growth_people": -1432138,
+          "growth_pct": -0.09160883131757568
+        },
+        "last_row": {
+          "region_name": "East Asia & Pacific",
+          "population_millions": 1561.886572,
+          "countries": 3,
+          "growth_people": -1432138,
+          "growth_pct": -0.09160883131757568
+        },
+        "data_sha256": "f09f2c17e4105f577a348a7b6141b1bb90be4022899993a7e79d88d1a7ed269c",
+        "sql": "SELECT region_name AS region_name, SUM(population_total) / 1000000.0 AS population_millions, SUM(country_count) AS countries, SUM(growth_people) AS growth_people, CASE WHEN COUNT(previous_year_population) = COUNT(*) THEN 100.0 * SUM(growth_people) / NULLIF(SUM(previous_year_population), 0) END AS growth_pct \nFROM mart.population_by_region \nWHERE region_code IN ('EAS') AND year IN (2023) GROUP BY region_name ORDER BY population_millions DESC \n LIMIT 1000;\n\n"
+      },
+      {
+        "chart_id": 2,
+        "title": "Population by region, 1960–2024 · million people",
+        "filters": [
+          {
+            "col": "region_code",
+            "op": "IN",
+            "val": [
+              "EAS"
+            ]
+          }
+        ],
+        "row_count": 65,
+        "columns": [
+          "year",
+          "EAS"
+        ],
+        "first_row": {
+          "year": 1960,
+          "EAS": 770.562477
+        },
+        "last_row": {
+          "year": 2024,
+          "EAS": 1560.144657
+        },
+        "data_sha256": "73f9405c4e2e1e912b2d805c09adac4f08e5f7de244cdffce423e123b2f5b4e1",
+        "sql": "SELECT year AS year, region_code AS region_code, SUM(population_total) / 1000000.0 AS population_millions \nFROM mart.population_by_region \nWHERE region_code IN ('EAS') GROUP BY year, region_code ORDER BY population_millions DESC \n LIMIT 1000;\n\n"
+      }
+    ]
+  }
+}

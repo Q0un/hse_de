@@ -1,0 +1,94 @@
+{
+  "object": "mart.population_by_region",
+  "constraints": [
+    "PRIMARY KEY (region_code, year)"
+  ],
+  "query": "SELECT * FROM mart.population_by_region WHERE year = 2023 ORDER BY population_total DESC",
+  "rows": [
+    {
+      "region_code": "EAS",
+      "year": 2023,
+      "region_name": "East Asia & Pacific",
+      "population_total": 1561886572,
+      "country_count": 3,
+      "previous_year_population": 1563318710,
+      "growth_people": -1432138,
+      "growth_pct": "-0.091609"
+    },
+    {
+      "region_code": "SAS",
+      "year": 2023,
+      "region_name": "South Asia",
+      "population_total": 1438069596,
+      "country_count": 1,
+      "previous_year_population": 1425423212,
+      "growth_people": 12646384,
+      "growth_pct": "0.887202"
+    },
+    {
+      "region_code": "ECS",
+      "year": 2023,
+      "region_name": "Europe & Central Asia",
+      "population_total": 364011689,
+      "country_count": 4,
+      "previous_year_population": null,
+      "growth_people": null,
+      "growth_pct": null
+    },
+    {
+      "region_code": "NAC",
+      "year": 2023,
+      "region_name": "North America",
+      "population_total": 336755052,
+      "country_count": 1,
+      "previous_year_population": 333996304,
+      "growth_people": 2758748,
+      "growth_pct": "0.825982"
+    },
+    {
+      "region_code": "LCN",
+      "year": 2023,
+      "region_name": "Latin America & Caribbean ",
+      "population_total": 211141729,
+      "country_count": 1,
+      "previous_year_population": 210306415,
+      "growth_people": 835314,
+      "growth_pct": "0.397189"
+    },
+    {
+      "region_code": "MEA",
+      "year": 2023,
+      "region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+      "population_total": 114535772,
+      "country_count": 1,
+      "previous_year_population": 112618250,
+      "growth_people": 1917522,
+      "growth_pct": "1.702674"
+    },
+    {
+      "region_code": "SSF",
+      "year": 2023,
+      "region_name": "Sub-Saharan Africa ",
+      "population_total": 63212384,
+      "country_count": 1,
+      "previous_year_population": 62378410,
+      "growth_people": 833974,
+      "growth_pct": "1.336959"
+    }
+  ],
+  "checks": [
+    {
+      "check_name": "key_and_required_fields",
+      "failures": 0
+    },
+    {
+      "check_name": "metrics_against_details",
+      "failures": 0
+    }
+  ],
+  "state": {
+    "source_rows": 779,
+    "mart_rows": 454,
+    "sha256": "066bdeae14d25707ca079897ec2838db9b1011cdf6909f799b9866a5a5e64a2f"
+  }
+}

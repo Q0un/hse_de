@@ -1,0 +1,28 @@
+[
+  {
+    "year": 2023,
+    "region": "all",
+    "metric": "population_millions",
+    "bi_api": "/api/v1/chart/data",
+    "bi_query": "SELECT SUM(population_total) / 1000000.0 AS population_millions \nFROM mart.population_by_region \nWHERE year IN (2023) \n LIMIT 1000;\n\n",
+    "bi_value": "4089.612794",
+    "sql": "SELECT SUM(population_total) / 1000000.0 FROM mart.population_by_region WHERE year = 2023",
+    "sql_parameters": [],
+    "sql_value": "4089.6127940000000000",
+    "equal_within_1_person": true
+  },
+  {
+    "year": 2023,
+    "region": "EAS",
+    "metric": "population_millions",
+    "bi_api": "/api/v1/chart/data",
+    "bi_query": "SELECT SUM(population_total) / 1000000.0 AS population_millions \nFROM mart.population_by_region \nWHERE year IN (2023) AND region_code IN ('EAS') \n LIMIT 1000;\n\n",
+    "bi_value": "1561.886572",
+    "sql": "SELECT SUM(population_total) / 1000000.0 FROM mart.population_by_region WHERE year = 2023 AND region_code = %s",
+    "sql_parameters": [
+      "EAS"
+    ],
+    "sql_value": "1561.8865720000000000",
+    "equal_within_1_person": true
+  }
+]
