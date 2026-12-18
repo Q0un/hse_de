@@ -1,0 +1,131 @@
+
+--- extract_snapshot, attempt 1 ---
+b0fb09e38095
+ INFO - ::group::Log message source details
+*** Found local files:
+***   * /opt/airflow/logs/dag_id=population_warehouse/run_id=hw2_001/task_id=extract_snapshot/attempt=1.log
+ INFO - ::endgroup::
+[2026-12-10T14:52:54.800+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-10T14:52:54.827+0000] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: population_warehouse.extract_snapshot hw2_001 [queued]>
+[2026-12-10T14:52:54.833+0000] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: population_warehouse.extract_snapshot hw2_001 [queued]>
+[2026-12-10T14:52:54.834+0000] {taskinstance.py:2884} INFO - Starting attempt 1 of 3
+[2026-12-10T14:52:54.843+0000] {taskinstance.py:2907} INFO - Executing <Task(_PythonDecoratedOperator): extract_snapshot> on 2026-12-10 14:52:53.437636+00:00
+[2026-12-10T14:52:54.848+0000] {standard_task_runner.py:72} INFO - Started process 134 to run task
+[2026-12-10T14:52:54.851+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'population_warehouse', 'extract_snapshot', 'hw2_001', '--job-id', '2', '--raw', '--subdir', 'DAGS_FOLDER/population_warehouse.py', '--cfg-path', '/tmp/tmp2kw21dob']
+[2026-12-10T14:52:54.853+0000] {standard_task_runner.py:105} INFO - Job 2: Subtask extract_snapshot
+[2026-12-10T14:52:54.913+0000] {task_command.py:467} INFO - Running <TaskInstance: population_warehouse.extract_snapshot hw2_001 [running]> on host b0fb09e38095
+[2026-12-10T14:52:55.036+0000] {taskinstance.py:3157} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='student' AIRFLOW_CTX_DAG_ID='population_warehouse' AIRFLOW_CTX_TASK_ID='extract_snapshot' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T14:52:53.437636+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='hw2_001'
+[2026-12-10T14:52:55.037+0000] {taskinstance.py:740} INFO - ::endgroup::
+[2026-12-10T14:52:55.051+0000] {base.py:84} INFO - Retrieving connection 'warehouse'
+[2026-12-10T14:52:55.067+0000] {pipeline.py:51} INFO - Extract batch_id=batch_001 rows=6 sha256=2e4b3800e5008821477a2b20a7246eb906fbeb2e949a62f0288c7f692bf72685
+[2026-12-10T14:52:55.067+0000] {python.py:240} INFO - Done. Returned value was: batch_001
+[2026-12-10T14:52:55.103+0000] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-12-10T14:52:55.103+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=population_warehouse, task_id=extract_snapshot, run_id=hw2_001, execution_date=20261210T145253, start_date=20261210T145254, end_date=20261210T145255
+[2026-12-10T14:52:55.184+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-10T14:52:55.222+0000] {taskinstance.py:3924} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-12-10T14:52:55.223+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
+
+--- verify_warehouse, attempt 1 ---
+b0fb09e38095
+ INFO - ::group::Log message source details
+*** Found local files:
+***   * /opt/airflow/logs/dag_id=population_warehouse/run_id=hw2_001/task_id=verify_warehouse/attempt=1.log
+ INFO - ::endgroup::
+[2026-12-10T14:53:02.802+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-10T14:53:02.832+0000] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: population_warehouse.verify_warehouse hw2_001 [queued]>
+[2026-12-10T14:53:02.841+0000] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: population_warehouse.verify_warehouse hw2_001 [queued]>
+[2026-12-10T14:53:02.841+0000] {taskinstance.py:2884} INFO - Starting attempt 1 of 3
+[2026-12-10T14:53:02.851+0000] {taskinstance.py:2907} INFO - Executing <Task(_PythonDecoratedOperator): verify_warehouse> on 2026-12-10 14:52:53.437636+00:00
+[2026-12-10T14:53:02.857+0000] {standard_task_runner.py:72} INFO - Started process 214 to run task
+[2026-12-10T14:53:02.860+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'population_warehouse', 'verify_warehouse', 'hw2_001', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/population_warehouse.py', '--cfg-path', '/tmp/tmpisqf5lju']
+[2026-12-10T14:53:02.863+0000] {standard_task_runner.py:105} INFO - Job 6: Subtask verify_warehouse
+[2026-12-10T14:53:02.922+0000] {task_command.py:467} INFO - Running <TaskInstance: population_warehouse.verify_warehouse hw2_001 [running]> on host b0fb09e38095
+[2026-12-10T14:53:03.033+0000] {taskinstance.py:3157} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='student' AIRFLOW_CTX_DAG_ID='population_warehouse' AIRFLOW_CTX_TASK_ID='verify_warehouse' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T14:52:53.437636+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='hw2_001'
+[2026-12-10T14:53:03.034+0000] {taskinstance.py:740} INFO - ::endgroup::
+[2026-12-10T14:53:03.044+0000] {base.py:84} INFO - Retrieving connection 'warehouse'
+[2026-12-10T14:53:03.058+0000] {pipeline.py:67} INFO - Quality warehouse_quality.sql: {"current_history_mismatch": 0, "duplicate_keys": 0, "invalid_population": 0, "multiple_current": 0, "overlapping_intervals": 0}
+[2026-12-10T14:53:03.062+0000] {pipeline.py:151} INFO - Verified: {"batch_id": "batch_001", "current_versions": 6, "deleted": 0, "fingerprint": "141c5d80d771860ff0caf10e548d9e30454f5845619f08e8a3d8339f25b5e77f", "history_rows": 6, "inserted": 6, "ods_rows": 6, "progress_batch": "batch_001", "quality": {"current_history_mismatch": 0, "duplicate_keys": 0, "invalid_population": 0, "multiple_current": 0, "overlapping_intervals": 0}, "raw_rows": 6, "skipped": false, "updated": 0}
+[2026-12-10T14:53:03.062+0000] {python.py:240} INFO - Done. Returned value was: {'batch_id': 'batch_001', 'inserted': 6, 'updated': 0, 'deleted': 0, 'skipped': False, 'ods_rows': 6, 'history_rows': 6, 'current_versions': 6, 'raw_rows': 6, 'progress_batch': 'batch_001', 'fingerprint': '141c5d80d771860ff0caf10e548d9e30454f5845619f08e8a3d8339f25b5e77f', 'quality': {'duplicate_keys': 0, 'invalid_population': 0, 'multiple_current': 0, 'overlapping_intervals': 0, 'current_history_mismatch': 0}}
+[2026-12-10T14:53:03.096+0000] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-12-10T14:53:03.096+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=population_warehouse, task_id=verify_warehouse, run_id=hw2_001, execution_date=20261210T145253, start_date=20261210T145302, end_date=20261210T145303
+[2026-12-10T14:53:03.153+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-10T14:53:03.174+0000] {taskinstance.py:3924} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-12-10T14:53:03.175+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
+
+--- transform_with_dbt, attempt 1 ---
+b0fb09e38095
+ INFO - ::group::Log message source details
+*** Found local files:
+***   * /opt/airflow/logs/dag_id=population_warehouse/run_id=hw2_001/task_id=transform_with_dbt/attempt=1.log
+ INFO - ::endgroup::
+[2026-12-10T14:52:55.858+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-10T14:52:55.885+0000] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: population_warehouse.transform_with_dbt hw2_001 [queued]>
+[2026-12-10T14:52:55.893+0000] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: population_warehouse.transform_with_dbt hw2_001 [queued]>
+[2026-12-10T14:52:55.893+0000] {taskinstance.py:2884} INFO - Starting attempt 1 of 3
+[2026-12-10T14:52:55.902+0000] {taskinstance.py:2907} INFO - Executing <Task(_PythonDecoratedOperator): transform_with_dbt> on 2026-12-10 14:52:53.437636+00:00
+[2026-12-10T14:52:55.906+0000] {standard_task_runner.py:72} INFO - Started process 137 to run task
+[2026-12-10T14:52:55.910+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'population_warehouse', 'transform_with_dbt', 'hw2_001', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/population_warehouse.py', '--cfg-path', '/tmp/tmpkqb2gjq5']
+[2026-12-10T14:52:55.911+0000] {standard_task_runner.py:105} INFO - Job 3: Subtask transform_with_dbt
+[2026-12-10T14:52:55.972+0000] {task_command.py:467} INFO - Running <TaskInstance: population_warehouse.transform_with_dbt hw2_001 [running]> on host b0fb09e38095
+[2026-12-10T14:52:56.080+0000] {taskinstance.py:3157} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='student' AIRFLOW_CTX_DAG_ID='population_warehouse' AIRFLOW_CTX_TASK_ID='transform_with_dbt' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T14:52:53.437636+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='hw2_001'
+[2026-12-10T14:52:56.081+0000] {taskinstance.py:740} INFO - ::endgroup::
+[2026-12-10T14:52:59.870+0000] {python.py:240} INFO - Done. Returned value was: batch_001
+[2026-12-10T14:52:59.904+0000] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-12-10T14:52:59.904+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=population_warehouse, task_id=transform_with_dbt, run_id=hw2_001, execution_date=20261210T145253, start_date=20261210T145255, end_date=20261210T145259
+[2026-12-10T14:52:59.972+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-10T14:53:00.007+0000] {taskinstance.py:3924} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-12-10T14:53:00.008+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
+
+--- check_source, attempt 1 ---
+b0fb09e38095
+ INFO - ::group::Log message source details
+*** Found local files:
+***   * /opt/airflow/logs/dag_id=population_warehouse/run_id=hw2_001/task_id=check_source/attempt=1.log
+ INFO - ::endgroup::
+[2026-12-10T14:53:00.865+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-10T14:53:00.893+0000] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: population_warehouse.check_source hw2_001 [queued]>
+[2026-12-10T14:53:00.901+0000] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: population_warehouse.check_source hw2_001 [queued]>
+[2026-12-10T14:53:00.901+0000] {taskinstance.py:2884} INFO - Starting attempt 1 of 3
+[2026-12-10T14:53:00.911+0000] {taskinstance.py:2907} INFO - Executing <Task(_PythonDecoratedOperator): check_source> on 2026-12-10 14:52:53.437636+00:00
+[2026-12-10T14:53:00.915+0000] {standard_task_runner.py:72} INFO - Started process 202 to run task
+[2026-12-10T14:53:00.919+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'population_warehouse', 'check_source', 'hw2_001', '--job-id', '4', '--raw', '--subdir', 'DAGS_FOLDER/population_warehouse.py', '--cfg-path', '/tmp/tmpnaj4wnus']
+[2026-12-10T14:53:00.921+0000] {standard_task_runner.py:105} INFO - Job 4: Subtask check_source
+[2026-12-10T14:53:00.979+0000] {task_command.py:467} INFO - Running <TaskInstance: population_warehouse.check_source hw2_001 [running]> on host b0fb09e38095
+[2026-12-10T14:53:01.085+0000] {taskinstance.py:3157} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='student' AIRFLOW_CTX_DAG_ID='population_warehouse' AIRFLOW_CTX_TASK_ID='check_source' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T14:52:53.437636+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='hw2_001'
+[2026-12-10T14:53:01.086+0000] {taskinstance.py:740} INFO - ::endgroup::
+[2026-12-10T14:53:01.096+0000] {base.py:84} INFO - Retrieving connection 'warehouse'
+[2026-12-10T14:53:01.107+0000] {pipeline.py:67} INFO - Quality source_quality.sql: {"duplicate_keys": 0, "empty_input": 0, "missing_required": 0, "negative_population": 0, "wrong_country": 0, "wrong_indicator": 0, "wrong_year": 0}
+[2026-12-10T14:53:01.107+0000] {python.py:240} INFO - Done. Returned value was: batch_001
+[2026-12-10T14:53:01.138+0000] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-12-10T14:53:01.138+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=population_warehouse, task_id=check_source, run_id=hw2_001, execution_date=20261210T145253, start_date=20261210T145300, end_date=20261210T145301
+[2026-12-10T14:53:01.211+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-10T14:53:01.245+0000] {taskinstance.py:3924} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-12-10T14:53:01.246+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
+
+--- apply_changes, attempt 1 ---
+b0fb09e38095
+ INFO - ::group::Log message source details
+*** Found local files:
+***   * /opt/airflow/logs/dag_id=population_warehouse/run_id=hw2_001/task_id=apply_changes/attempt=1.log
+ INFO - ::endgroup::
+[2026-12-10T14:53:01.953+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-10T14:53:01.982+0000] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: population_warehouse.apply_changes hw2_001 [queued]>
+[2026-12-10T14:53:01.990+0000] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: population_warehouse.apply_changes hw2_001 [queued]>
+[2026-12-10T14:53:01.990+0000] {taskinstance.py:2884} INFO - Starting attempt 1 of 3
+[2026-12-10T14:53:02.000+0000] {taskinstance.py:2907} INFO - Executing <Task(_PythonDecoratedOperator): apply_changes> on 2026-12-10 14:52:53.437636+00:00
+[2026-12-10T14:53:02.005+0000] {standard_task_runner.py:72} INFO - Started process 211 to run task
+[2026-12-10T14:53:02.008+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'population_warehouse', 'apply_changes', 'hw2_001', '--job-id', '5', '--raw', '--subdir', 'DAGS_FOLDER/population_warehouse.py', '--cfg-path', '/tmp/tmp2dn9rv1s']
+[2026-12-10T14:53:02.010+0000] {standard_task_runner.py:105} INFO - Job 5: Subtask apply_changes
+[2026-12-10T14:53:02.069+0000] {task_command.py:467} INFO - Running <TaskInstance: population_warehouse.apply_changes hw2_001 [running]> on host b0fb09e38095
+[2026-12-10T14:53:02.175+0000] {taskinstance.py:3157} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='student' AIRFLOW_CTX_DAG_ID='population_warehouse' AIRFLOW_CTX_TASK_ID='apply_changes' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T14:52:53.437636+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='hw2_001'
+[2026-12-10T14:53:02.175+0000] {taskinstance.py:740} INFO - ::endgroup::
+[2026-12-10T14:53:02.185+0000] {base.py:84} INFO - Retrieving connection 'warehouse'
+[2026-12-10T14:53:02.197+0000] {pipeline.py:67} INFO - Quality source_quality.sql: {"duplicate_keys": 0, "empty_input": 0, "missing_required": 0, "negative_population": 0, "wrong_country": 0, "wrong_indicator": 0, "wrong_year": 0}
+[2026-12-10T14:53:02.211+0000] {pipeline.py:67} INFO - Quality warehouse_quality.sql: {"current_history_mismatch": 0, "duplicate_keys": 0, "invalid_population": 0, "multiple_current": 0, "overlapping_intervals": 0}
+[2026-12-10T14:53:02.214+0000] {pipeline.py:116} INFO - Increment: {"batch_id": "batch_001", "deleted": 0, "inserted": 6, "skipped": false, "updated": 0}
+[2026-12-10T14:53:02.214+0000] {python.py:240} INFO - Done. Returned value was: {'batch_id': 'batch_001', 'inserted': 6, 'updated': 0, 'deleted': 0, 'skipped': False}
+[2026-12-10T14:53:02.246+0000] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-12-10T14:53:02.246+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=population_warehouse, task_id=apply_changes, run_id=hw2_001, execution_date=20261210T145253, start_date=20261210T145301, end_date=20261210T145302
+[2026-12-10T14:53:02.301+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-10T14:53:02.331+0000] {taskinstance.py:3924} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-12-10T14:53:02.332+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

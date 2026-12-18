@@ -1,0 +1,391 @@
+{
+  "runs": [
+    {
+      "run_id": "hw2_001",
+      "batch_id": "batch_001",
+      "state": "success",
+      "task_states": {
+        "extract_snapshot": "success",
+        "verify_warehouse": "success",
+        "transform_with_dbt": "success",
+        "check_source": "success",
+        "apply_changes": "success"
+      },
+      "metrics": {
+        "batch_id": "batch_001",
+        "inserted": 6,
+        "updated": 0,
+        "deleted": 0,
+        "skipped": false,
+        "ods_rows": 6,
+        "history_rows": 6,
+        "current_versions": 6,
+        "raw_rows": 6,
+        "progress_batch": "batch_001",
+        "fingerprint": "141c5d80d771860ff0caf10e548d9e30454f5845619f08e8a3d8339f25b5e77f",
+        "quality": {
+          "duplicate_keys": 0,
+          "invalid_population": 0,
+          "multiple_current": 0,
+          "overlapping_intervals": 0,
+          "current_history_mismatch": 0
+        }
+      }
+    },
+    {
+      "run_id": "hw2_002",
+      "batch_id": "batch_002",
+      "state": "success",
+      "task_states": {
+        "check_source": "success",
+        "extract_snapshot": "success",
+        "transform_with_dbt": "success",
+        "apply_changes": "success",
+        "verify_warehouse": "success"
+      },
+      "metrics": {
+        "batch_id": "batch_002",
+        "inserted": 2,
+        "updated": 1,
+        "deleted": 1,
+        "skipped": false,
+        "ods_rows": 7,
+        "history_rows": 9,
+        "current_versions": 7,
+        "raw_rows": 13,
+        "progress_batch": "batch_002",
+        "fingerprint": "483d4ca570761170a7633869ae92068035791776716f59ed3a9657d5bc577230",
+        "quality": {
+          "duplicate_keys": 0,
+          "invalid_population": 0,
+          "multiple_current": 0,
+          "overlapping_intervals": 0,
+          "current_history_mismatch": 0
+        }
+      }
+    },
+    {
+      "run_id": "hw2_bad",
+      "batch_id": "batch_003",
+      "state": "failed",
+      "task_states": {
+        "apply_changes": "upstream_failed",
+        "check_source": "failed",
+        "extract_snapshot": "success",
+        "transform_with_dbt": "success",
+        "verify_warehouse": "upstream_failed"
+      }
+    },
+    {
+      "run_id": "hw2_repeat",
+      "batch_id": "batch_002",
+      "state": "success",
+      "task_states": {
+        "check_source": "success",
+        "extract_snapshot": "success",
+        "transform_with_dbt": "success",
+        "apply_changes": "success",
+        "verify_warehouse": "success"
+      },
+      "metrics": {
+        "batch_id": "batch_002",
+        "inserted": 0,
+        "updated": 0,
+        "deleted": 0,
+        "skipped": true,
+        "ods_rows": 7,
+        "history_rows": 9,
+        "current_versions": 7,
+        "raw_rows": 21,
+        "progress_batch": "batch_002",
+        "fingerprint": "483d4ca570761170a7633869ae92068035791776716f59ed3a9657d5bc577230",
+        "quality": {
+          "duplicate_keys": 0,
+          "invalid_population": 0,
+          "multiple_current": 0,
+          "overlapping_intervals": 0,
+          "current_history_mismatch": 0
+        }
+      }
+    }
+  ],
+  "after_bad": {
+    "batch_id": "batch_003",
+    "inserted": 0,
+    "updated": 0,
+    "deleted": 0,
+    "skipped": true,
+    "ods_rows": 7,
+    "history_rows": 9,
+    "current_versions": 7,
+    "raw_rows": 21,
+    "progress_batch": "batch_002",
+    "fingerprint": "483d4ca570761170a7633869ae92068035791776716f59ed3a9657d5bc577230",
+    "quality": {
+      "duplicate_keys": 0,
+      "invalid_population": 0,
+      "multiple_current": 0,
+      "overlapping_intervals": 0,
+      "current_history_mismatch": 0
+    }
+  },
+  "final_metrics": {
+    "batch_id": "batch_002",
+    "inserted": 0,
+    "updated": 0,
+    "deleted": 0,
+    "skipped": true,
+    "ods_rows": 7,
+    "history_rows": 9,
+    "current_versions": 7,
+    "raw_rows": 21,
+    "progress_batch": "batch_002",
+    "fingerprint": "483d4ca570761170a7633869ae92068035791776716f59ed3a9657d5bc577230",
+    "quality": {
+      "duplicate_keys": 0,
+      "invalid_population": 0,
+      "multiple_current": 0,
+      "overlapping_intervals": 0,
+      "current_history_mismatch": 0
+    }
+  },
+  "warehouse": {
+    "batches": [
+      {
+        "batch_id": "batch_001",
+        "observed_at": "2026-12-01 00:00:00+00:00",
+        "file_sha256": "2e4b3800e5008821477a2b20a7246eb906fbeb2e949a62f0288c7f692bf72685",
+        "record_count": 6,
+        "status": "applied"
+      },
+      {
+        "batch_id": "batch_002",
+        "observed_at": "2026-12-02 00:00:00+00:00",
+        "file_sha256": "d7fea47eac9fa1f0e9d51c883df197f508906a5a60e08a33899b24a85bf8889c",
+        "record_count": 7,
+        "status": "applied"
+      },
+      {
+        "batch_id": "batch_003",
+        "observed_at": "2026-12-03 00:00:00+00:00",
+        "file_sha256": "020eae30668d7d9337ae5000a6571410e3270376b356af821bfc8c1cc99afdf4",
+        "record_count": 8,
+        "status": "received"
+      }
+    ],
+    "ods": [
+      {
+        "country_code": "BRA",
+        "country_name": "Brazil",
+        "year": 2022,
+        "population": 210306415,
+        "indicator_code": "SP.POP.TOTL",
+        "row_hash": "832c44f7dfa323a46600635967bc179d",
+        "batch_id": "batch_001",
+        "loaded_at": "2026-12-10 14:53:02.192067+00:00"
+      },
+      {
+        "country_code": "BRA",
+        "country_name": "Brazil",
+        "year": 2023,
+        "population": 211141729,
+        "indicator_code": "SP.POP.TOTL",
+        "row_hash": "dc3fa0aa893ee399bebfa6f52e494fab",
+        "batch_id": "batch_002",
+        "loaded_at": "2026-12-10 14:55:04.356225+00:00"
+      },
+      {
+        "country_code": "RUS",
+        "country_name": "Russian Federation",
+        "year": 2021,
+        "population": 144746762,
+        "indicator_code": "SP.POP.TOTL",
+        "row_hash": "25289f5c188f1aaf8b098eb7c10a15d5",
+        "batch_id": "batch_002",
+        "loaded_at": "2026-12-10 14:55:04.356225+00:00"
+      },
+      {
+        "country_code": "RUS",
+        "country_name": "Russian Federation",
+        "year": 2023,
+        "population": 143826130,
+        "indicator_code": "SP.POP.TOTL",
+        "row_hash": "15ad7a3fa307c06aaf947df31b950d98",
+        "batch_id": "batch_001",
+        "loaded_at": "2026-12-10 14:53:02.192067+00:00"
+      },
+      {
+        "country_code": "USA",
+        "country_name": "United States",
+        "year": 2022,
+        "population": 333996304,
+        "indicator_code": "SP.POP.TOTL",
+        "row_hash": "92427cc8449da64eee886f45882f61a1",
+        "batch_id": "batch_001",
+        "loaded_at": "2026-12-10 14:53:02.192067+00:00"
+      },
+      {
+        "country_code": "USA",
+        "country_name": "United States",
+        "year": 2023,
+        "population": 336755052,
+        "indicator_code": "SP.POP.TOTL",
+        "row_hash": "42d47f277e1121ac94db8ae51f1e9bf1",
+        "batch_id": "batch_001",
+        "loaded_at": "2026-12-10 14:53:02.192067+00:00"
+      },
+      {
+        "country_code": "USA",
+        "country_name": "United States",
+        "year": 2024,
+        "population": 340003797,
+        "indicator_code": "SP.POP.TOTL",
+        "row_hash": "0d3c4e19ec3e362554bd7c9ab4c1359e",
+        "batch_id": "batch_002",
+        "loaded_at": "2026-12-10 14:55:04.356225+00:00"
+      }
+    ],
+    "history": [
+      {
+        "country_code": "BRA",
+        "country_name": "Brazil",
+        "year": 2022,
+        "population": 210306415,
+        "indicator_code": "SP.POP.TOTL",
+        "row_hash": "832c44f7dfa323a46600635967bc179d",
+        "batch_id": "batch_001",
+        "valid_from": "2026-12-01 00:00:00+00:00",
+        "valid_to": null,
+        "is_current": true
+      },
+      {
+        "country_code": "BRA",
+        "country_name": "Brazil",
+        "year": 2023,
+        "population": 211140729,
+        "indicator_code": "SP.POP.TOTL",
+        "row_hash": "a0fa44baff63966d7e4d9f58ef5065b0",
+        "batch_id": "batch_001",
+        "valid_from": "2026-12-01 00:00:00+00:00",
+        "valid_to": "2026-12-02 00:00:00+00:00",
+        "is_current": false
+      },
+      {
+        "country_code": "BRA",
+        "country_name": "Brazil",
+        "year": 2023,
+        "population": 211141729,
+        "indicator_code": "SP.POP.TOTL",
+        "row_hash": "dc3fa0aa893ee399bebfa6f52e494fab",
+        "batch_id": "batch_002",
+        "valid_from": "2026-12-02 00:00:00+00:00",
+        "valid_to": null,
+        "is_current": true
+      },
+      {
+        "country_code": "RUS",
+        "country_name": "Russian Federation",
+        "year": 2021,
+        "population": 144746762,
+        "indicator_code": "SP.POP.TOTL",
+        "row_hash": "25289f5c188f1aaf8b098eb7c10a15d5",
+        "batch_id": "batch_002",
+        "valid_from": "2026-12-02 00:00:00+00:00",
+        "valid_to": null,
+        "is_current": true
+      },
+      {
+        "country_code": "RUS",
+        "country_name": "Russian Federation",
+        "year": 2022,
+        "population": 144236933,
+        "indicator_code": "SP.POP.TOTL",
+        "row_hash": "c12f073383f9c6b28fa45c6162a27789",
+        "batch_id": "batch_001",
+        "valid_from": "2026-12-01 00:00:00+00:00",
+        "valid_to": "2026-12-02 00:00:00+00:00",
+        "is_current": false
+      },
+      {
+        "country_code": "RUS",
+        "country_name": "Russian Federation",
+        "year": 2023,
+        "population": 143826130,
+        "indicator_code": "SP.POP.TOTL",
+        "row_hash": "15ad7a3fa307c06aaf947df31b950d98",
+        "batch_id": "batch_001",
+        "valid_from": "2026-12-01 00:00:00+00:00",
+        "valid_to": null,
+        "is_current": true
+      },
+      {
+        "country_code": "USA",
+        "country_name": "United States",
+        "year": 2022,
+        "population": 333996304,
+        "indicator_code": "SP.POP.TOTL",
+        "row_hash": "92427cc8449da64eee886f45882f61a1",
+        "batch_id": "batch_001",
+        "valid_from": "2026-12-01 00:00:00+00:00",
+        "valid_to": null,
+        "is_current": true
+      },
+      {
+        "country_code": "USA",
+        "country_name": "United States",
+        "year": 2023,
+        "population": 336755052,
+        "indicator_code": "SP.POP.TOTL",
+        "row_hash": "42d47f277e1121ac94db8ae51f1e9bf1",
+        "batch_id": "batch_001",
+        "valid_from": "2026-12-01 00:00:00+00:00",
+        "valid_to": null,
+        "is_current": true
+      },
+      {
+        "country_code": "USA",
+        "country_name": "United States",
+        "year": 2024,
+        "population": 340003797,
+        "indicator_code": "SP.POP.TOTL",
+        "row_hash": "0d3c4e19ec3e362554bd7c9ab4c1359e",
+        "batch_id": "batch_002",
+        "valid_from": "2026-12-02 00:00:00+00:00",
+        "valid_to": null,
+        "is_current": true
+      }
+    ],
+    "progress": [
+      {
+        "pipeline_id": "population",
+        "last_batch_id": "batch_002",
+        "last_observed_at": "2026-12-02 00:00:00+00:00",
+        "scope": {
+          "end_year": 2024,
+          "countries": [
+            "BRA",
+            "RUS",
+            "USA"
+          ],
+          "start_year": 2021
+        }
+      }
+    ]
+  },
+  "dbt_models": [
+    {
+      "name": "population_typed",
+      "materialized": "table",
+      "depends_on": [
+        "model.population_warehouse.population_flat"
+      ]
+    },
+    {
+      "name": "population_flat",
+      "materialized": "view",
+      "depends_on": [
+        "source.population_warehouse.raw.population_records"
+      ]
+    }
+  ]
+}
